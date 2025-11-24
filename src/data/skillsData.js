@@ -1,0 +1,51 @@
+export const skillsData = {
+  'Programming Languages': [
+    { name: 'C', level: 4 },
+    { name: 'C++ (DSA)', level: 5 },
+    { name: 'Java', level: 4 },
+    { name: 'Python', level: 4 },
+    { name: 'JavaScript', level: 5 },
+    { name: 'TypeScript', level: 4 },
+  ],
+  'Web Development': [
+    { name: 'HTML', level: 5 },
+    { name: 'CSS', level: 5 },
+    { name: 'Tailwind CSS', level: 5 },
+    { name: 'Bootstrap', level: 4 },
+    { name: 'React', level: 5 },
+    { name: 'Redux', level: 3 },
+    { name: 'REST APIs', level: 4 },
+  ],
+  'Backend & Databases': [
+    { name: 'SQL', level: 4 },
+    { name: 'MySQL', level: 4 },
+    { name: 'PHP', level: 4 },
+    { name: 'Node.js', level: 3 },
+  ],
+  'Tools': [
+    { name: 'Git', level: 5 },
+    { name: 'GitHub', level: 5 },
+    { name: 'VS Code', level: 5 },
+  ],
+  'CS Subjects': [
+    { name: 'Data Structures & Algorithms', level: 5 },
+    { name: 'DBMS', level: 4 },
+    { name: 'Operating Systems', level: 4 },
+    { name: 'Networking', level: 4 },
+  ],
+  'Cybersecurity': [
+    { name: 'OWASP Top 10', level: 4 },
+    { name: 'XSS (Cross-Site Scripting)', level: 4 },
+    { name: 'IDS/IPS', level: 3 },
+    { name: 'Cryptography', level: 4 },
+    { name: 'Steganography', level: 3 },
+    { name: 'Network Vulnerabilities', level: 4 },
+    { name: 'Ethical Hacking Basics', level: 4 },
+  ],
+  'Hardware / Embedded': [
+    { name: 'Arduino', level: 4 },
+    { name: 'Sensor Modules', level: 4 },
+    { name: 'Drones', level: 3 },
+    { name: 'RC Vehicles', level: 3 },
+  ],
+};

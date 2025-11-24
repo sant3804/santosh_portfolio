@@ -1,0 +1,86 @@
+export const projectsData = [
+  {
+    id: 'MovieDekho',
+    name: 'Movie Dekho',
+    icon: '🎬',
+    status: 'Completed',
+    description: 'Movie discovery and information platform built with React. Features include movie search, detailed information, ratings, trailers, and recommendations. Integrated with TMDB API for real-time movie data and trending content.',
+    tech: ['React', 'JavaScript', 'TMDB API', 'CSS', 'REST API'],
+    links: {
+      github: null,
+      live: 'https://movie-dekho-drab.vercel.app',
+    },
+  },
+  {
+    id: 'GrocerySystem',
+    name: 'Online Grocery Management System',
+    icon: '🛒',
+    status: 'Completed',
+    description: 'Full-stack web application for online grocery shopping. Users can browse products, manage shopping cart, and complete checkout process. Built with PHP backend and MySQL database.',
+    tech: ['HTML', 'CSS', 'JavaScript', 'PHP', 'MySQL'],
+    links: {
+      github: 'https://github.com/sant3804/Jaynagar_mart03',
+      live: null,
+    },
+  },
+  {
+    id: 'NewsApp',
+    name: 'News Display Website',
+    icon: '📰',
+    status: 'Completed',
+    description: 'Modern news aggregation website built with React. Features include API integration for live news, dark mode toggle, and category-based filtering for personalized news browsing.',
+    tech: ['React', 'JavaScript', 'REST API', 'CSS'],
+    links: {
+      github: null,
+      live: 'https://iso-news.vercel.app',
+    },
+  },
+  {
+    id: 'CGPA-Calculator',
+    name: 'CGPA Calculator',
+    icon: '🎓',
+    status: 'Completed',
+    description: 'Web-based calculator for computing GPA and CGPA. Simple, intuitive interface for students to calculate their academic performance across multiple semesters.',
+    tech: ['HTML', 'CSS', 'JavaScript'],
+    links: {
+      github: null,
+      live: null,
+    },
+  },
+  {
+    id: 'DroneProject',
+    name: 'Drone with 4K Camera',
+    icon: '🚁',
+    status: 'In Progress',
+    description: 'Custom-built drone with 200m range and 4K camera capability. Currently working on flight controller programming and camera mount stabilization system.',
+    tech: ['Arduino', 'C++', 'Flight Controller', 'Sensor Integration'],
+    links: {
+      github: null,
+      live: null,
+    },
+  },
+  {
+    id: 'MedicineDelivery',
+    name: 'Instant Medicine Delivery Application',
+    icon: '💊',
+    status: 'In Progress',
+    description: 'On-demand medicine delivery platform connecting users with nearby pharmacies. Features include real-time order tracking, prescription upload, medicine search, and quick delivery service for emergency medical needs.',
+    tech: ['React', 'Node.js', 'Express', 'MongoDB', 'Google Maps API', 'Payment Gateway'],
+    links: {
+      github: null,
+      live: null,
+    },
+  },
+  {
+    id: 'SmartAttendance',
+    name: 'Smart Attendance System',
+    icon: '📋',
+    status: 'Completed',
+    description: 'Automated attendance tracking system using face recognition technology. Features include real-time attendance marking, student database management, attendance reports, and analytics dashboard for teachers and administrators.',
+    tech: ['Python', 'OpenCV', 'Face Recognition', 'MySQL', 'Flask', 'HTML/CSS'],
+    links: {
+      github: 'https://github.com/sant3804/Smart-Attendance-System',
+      live: null,
+    },
+  },
+];
